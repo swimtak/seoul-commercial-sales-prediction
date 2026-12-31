@@ -9,7 +9,7 @@
 
 > 📓 **[전체 분석 코드 및 실행 결과 보기 (Jupyter Notebook)](https://github.com/swimtak/seoul-commercial-sales-prediction/blob/main/seoul_commercial_sales_prediction.ipynb)**  
 
-서울시 상권분석서비스(길단위 유동인구 + 추정매출) 공공데이터를 분기·자치구 단위로 통합하여, **"유동인구가 많으면 정말 매출이 높을까?"**라는 가설을 검증하고 상권 매출 등급(`Low` / `Medium` / `High`)을 예측하는 머신러닝 분류 모델을 구축한 프로젝트입니다.
+서울시 상권분석서비스(길단위 유동인구 + 추정매출) 공공데이터를 분기·자치구 단위로 통합하여, "유동인구가 많으면 정말 매출이 높을까?"라는 가설을 검증하고 상권 매출 등급(`Low` / `Medium` / `High`)을 예측하는 머신러닝 분류 모델을 구축한 프로젝트입니다.
 
 ---
 
